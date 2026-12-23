@@ -21,12 +21,14 @@ spring:
   #open ai configurations
   ai:
     openai:
-      api-key: ${OPENAI_API_KEY:demo-key}
+      api-key: ${API_KEY}
+      base-url: https://openrouter.ai/api/v1
       chat:
-        model: ${OPENAI_CHAT_MODEL:gpt-4o-mini}
-        temperature: 0.2
+        options:
+          model: openai/gpt-4o-mini
+          temperature: 0.2
       embedding:
-        model: ${OPENAI_EMBEDDING_MODEL:text-embedding-3-small}
+        model: text-embedding-3-small
 
 
     vectorstore:
